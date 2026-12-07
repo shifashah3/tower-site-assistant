@@ -1,0 +1,14 @@
+streamlit>=1.40
+langchain>=1.2,<2
+langgraph>=1.1,<2
+langchain-core
+langchain-google-genai>=4.0,<5
+faiss-cpu>=1.11,<2
+rank-bm25==0.2.2
+flashrank==0.2.10
+sentence-transformers>=3,<7
+pytesseract>=0.3.13
+pillow>=11,<13
+pandas>=2.2,<4
+numpy
+python-dotenv>=1,<2
